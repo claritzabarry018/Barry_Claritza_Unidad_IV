@@ -1,1 +1,137 @@
+/* Selector universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+/* Selector de tipo y herencia */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    background-color: #f2f2f2;
+    line-height: 1.6;
+}
+
+/* Selector agrupado */
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin-bottom: 12px;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #553b3e;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* CONTENEDORES Y SECCIONES */
+
+.contenedor {
+    background-color: white;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Selector de identificador */
+#inicio {
+    border-bottom: 5px solid #89545a;
+}
+
+/* Selector de clase */
+.mensaje {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Títulos de las secciones */
+h2 {
+    color: #89545a;
+    font-size: 24px;
+    border-bottom: 2px solid #dddddd;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #553b3e;
+    font-size: 19px;
+}
+
+/* IMAGEN DE PERFIL */
+
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 4px solid #89545a;
+}
+
+/* HABILIDADES */
+
+.lista-habilidades {
+    padding-left: 25px;
+}
+
+.lista-habilidades li {
+    margin-bottom: 8px;
+}
+
+/* PROYECTOS */
+
+.proyecto {
+    background-color: #f7eeee;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 5px solid #89545a;
+    border-radius: 5px;
+}
+
+.proyecto p {
+    font-size: 15px;
+}
+
+/* ENLACES */
+
+a {
+    color: #1769aa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #553b3e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Ejemplo de color en formato RGB */
+footer p {
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+}
